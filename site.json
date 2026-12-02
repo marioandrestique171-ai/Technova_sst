@@ -1,0 +1,10 @@
+{
+  "description": "A workplace safety platform for technology teams to manage hazards, audit ergonomics, guide active breaks, and prevent screen fatigue.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
